@@ -29,3 +29,4 @@ Each note has: the concept in plain words, an example, code, time/space complexi
 | 15 | 2026-11-28 | [Binary search trees](2026-11/2026-11-28-binary-search-trees.md) |
 | 16 | 2026-11-29 | [Heaps / priority queue](2026-11/2026-11-29-heaps-priority-queue.md) |
 | 17 | 2026-11-30 | [Graphs: BFS](2026-11/2026-11-30-graphs-bfs.md) |
+| 18 | 2026-12-01 | [Graphs: DFS](2026-12/2026-12-01-graphs-dfs.md) |

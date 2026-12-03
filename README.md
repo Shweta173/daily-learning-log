@@ -31,3 +31,4 @@ Each note has: the concept in plain words, an example, code, time/space complexi
 | 17 | 2026-11-30 | [Graphs: BFS](2026-11/2026-11-30-graphs-bfs.md) |
 | 18 | 2026-12-01 | [Graphs: DFS](2026-12/2026-12-01-graphs-dfs.md) |
 | 19 | 2026-12-02 | [Topological sort](2026-12/2026-12-02-topological-sort.md) |
+| 20 | 2026-12-03 | [Union-Find](2026-12/2026-12-03-union-find.md) |

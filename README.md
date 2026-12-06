@@ -34,3 +34,4 @@ Each note has: the concept in plain words, an example, code, time/space complexi
 | 20 | 2026-12-03 | [Union-Find](2026-12/2026-12-03-union-find.md) |
 | 21 | 2026-12-04 | [Backtracking](2026-12/2026-12-04-backtracking.md) |
 | 22 | 2026-12-05 | [Greedy](2026-12/2026-12-05-greedy.md) |
+| 23 | 2026-12-06 | [Intro to dynamic programming](2026-12/2026-12-06-intro-to-dynamic-programming.md) |

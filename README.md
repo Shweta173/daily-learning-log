@@ -36,3 +36,4 @@ Each note has: the concept in plain words, an example, code, time/space complexi
 | 22 | 2026-12-05 | [Greedy](2026-12/2026-12-05-greedy.md) |
 | 23 | 2026-12-06 | [Intro to dynamic programming](2026-12/2026-12-06-intro-to-dynamic-programming.md) |
 | 24 | 2026-12-07 | [1D DP](2026-12/2026-12-07-1d-dp.md) |
+| 25 | 2026-12-08 | [2D DP](2026-12/2026-12-08-2d-dp.md) |

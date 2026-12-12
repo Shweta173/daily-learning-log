@@ -40,3 +40,4 @@ Each note has: the concept in plain words, an example, code, time/space complexi
 | 26 | 2026-12-09 | [Bit manipulation](2026-12/2026-12-09-bit-manipulation.md) |
 | 27 | 2026-12-10 | [Tries](2026-12/2026-12-10-tries.md) |
 | 28 | 2026-12-11 | [Intervals](2026-12/2026-12-11-intervals.md) |
+| 29 | 2026-12-12 | [Matrix problems](2026-12/2026-12-12-matrix-problems.md) |
